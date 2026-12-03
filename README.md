@@ -179,7 +179,7 @@ The fine-tuned model successfully generated a concise summary capturing the cent
 
 This confirms that the initial inference pipeline is functional. Systematic evaluation of summary quality remains a future task.
 
-## 9. Frontend Development and UI
+## 9. Frontend Development
 
 The initial frontend interface has been developed using **HTML and CSS**.
 
