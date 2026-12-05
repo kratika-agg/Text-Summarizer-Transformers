@@ -37,7 +37,7 @@ The project follows a progressive development approach, starting with model deve
 | Data Processing | Pandas |
 | Model Training | Hugging Face Trainer API |
 | Development Environment | Jupyter Notebook, VS Code |
-| Frontend | HTML, CSS , Javascript| 
+| Frontend | HTML, CSS | 
 | Backend (Planned) | FastAPI |
 | Hardware Acceleration | Apple Metal Performance Shaders (MPS), where supported |
 
