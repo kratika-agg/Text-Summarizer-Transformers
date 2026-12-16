@@ -185,7 +185,7 @@ The initial frontend interface has been developed using **HTML and CSS**.
 
 The objective is to provide a simple, intuitive interface through which users can enter conversational text and view the generated summary.
 
-### 9.1 User Interface Components
+### 9.1 User Interface Components(UI components)
 
 The initial interface includes:
 
