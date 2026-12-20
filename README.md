@@ -210,7 +210,7 @@ The implemented styling includes:
 - Button hover effects.
 - A highlighted summary output section.
 
-### 9.3 Frontend Project Files
+### 9.3 Frontend Project Files and Resources
 
 | File | Description |
 |---|---|
