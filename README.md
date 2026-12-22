@@ -104,7 +104,7 @@ The project uses **T5 (Text-to-Text Transfer Transformer)**, a sequence-to-seque
 
 The pretrained `t5-small` checkpoint is loaded using Hugging Face Transformers.
 
-### Model Implementation
+### Model Implementation and Workflow
 
 - Model class: `T5ForConditionalGeneration`
 - Tokenizer class: `T5Tokenizer`
