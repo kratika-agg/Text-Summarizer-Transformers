@@ -12,7 +12,7 @@ The project uses the **SAMSum conversational dataset** and fine-tunes the pretra
 
 Conversations often contain redundant information, multiple speakers, and lengthy exchanges that make it difficult to identify the most important information quickly.
 
-This project aims to address that challenge by developing a dialogue summarization pipeline that:
+This project aims to address that challenge by developing a dialogue summarization pipeline that adheres:
 
 - Processes raw conversational text.
 - Cleans and preprocesses dialogue data.
