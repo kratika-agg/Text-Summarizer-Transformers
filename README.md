@@ -14,7 +14,7 @@ Conversations often contain redundant information, multiple speakers, and length
 
 This project aims to address that challenge by developing a dialogue summarization pipeline:
 
-- Processes raw conversational textw.
+- Processes raw conversational text.
 - Cleans and preprocesses dialogue data.
 - Converts text into model-compatible token representations.
 - Fine-tunes a pretrained T5 Transformer model.
